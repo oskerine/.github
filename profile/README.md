@@ -23,4 +23,10 @@ Oskerine publishes open-source community nodes for n8n. Start with QA Toolkit fo
 | [mcp-doctor](https://github.com/oskerine/mcp-doctor) | Audit local MCP server configs (Claude Code, Cursor, Codex) for context-token cost, suspicious tool descriptions, tool shadowing and server latency — gets an A–F grade. Node and Python CLIs. |
 | [agentlint](https://github.com/oskerine/agentlint) | Lint `AGENTS.md`, `CLAUDE.md` and `SKILL.md` for broken paths and commands, duplicates, conflicting rules and token waste. Node and Python CLIs plus a GitHub Action. |
 
+## Load testing for Web3
+
+| Project | What it does |
+| --- | --- |
+| [web3load](https://github.com/alxtikhonov/web3load) | Open-source Go load-testing framework for Web3 RPC nodes, transactions and smart-contract flows (EVM and Solana). |
+
 All projects are MIT-licensed. They are independent community projects, not made or endorsed by Mailosaur or TestRail.
