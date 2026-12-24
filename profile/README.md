@@ -16,4 +16,11 @@ Oskerine publishes open-source community nodes for n8n. Start with QA Toolkit fo
 | [pytest-sla](https://github.com/oskerine/pytest-sla) | `@pytest.mark.sla` latency, availability and error-rate budgets for pytest, with nearest-rank percentiles, reports and excluded warm-up samples. | [![PyPI version](https://img.shields.io/pypi/v/pytest-sla.svg)](https://pypi.org/project/pytest-sla/) |
 | [pytest-mailosaur](https://github.com/oskerine/pytest-mailosaur) | pytest fixtures for Mailosaur email and SMS: unique addresses, waiting, code and link extraction, TOTP, attachment downloads and cleanup. | [![PyPI version](https://img.shields.io/pypi/v/pytest-mailosaur.svg)](https://pypi.org/project/pytest-mailosaur/) |
 
+## Developer tools for AI agents
+
+| Project | What it does |
+| --- | --- |
+| [mcp-doctor](https://github.com/oskerine/mcp-doctor) | Audit local MCP server configs (Claude Code, Cursor, Codex) for context-token cost, suspicious tool descriptions, tool shadowing and server latency — gets an A–F grade. Node and Python CLIs. |
+| [agentlint](https://github.com/oskerine/agentlint) | Lint `AGENTS.md`, `CLAUDE.md` and `SKILL.md` for broken paths and commands, duplicates, conflicting rules and token waste. Node and Python CLIs plus a GitHub Action. |
+
 All projects are MIT-licensed. They are independent community projects, not made or endorsed by Mailosaur or TestRail.
